@@ -8,8 +8,6 @@ This repository contains real acquisitions of objects placed on the 120 × 90 cm
 
 The set was selected to cover this background variability, and every scene comes with a manually verified instance ground truth. In the paper (Sec. IV-A) it is used for the quantitative real-image evaluation of the segmentation pipeline, complementing the synthetic dataset, which is the primary benchmark.
 
-**No ground-truth instance masks are available for these acquisitions.** Accordingly, in the paper they are assessed qualitatively — through visual inspection of the predicted segmentation masks — rather than through the region-based and boundary-sensitive metrics (IoU, Dice, Boundary IoU) computed on the synthetic dataset.
-
 ## Contents
 
 - images/: the 7 annotated scenes (PNG, at the annotation resolution).
